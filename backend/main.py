@@ -11,6 +11,7 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:3000",
         "http://127.0.0.1:3000",
+        "https://app-stakeholder360-frontend-ggd7bhf0bxemfzdf.centralus-01.azurewebsites.net"
     ],
     allow_credentials=True,
     allow_methods=["*"],
